@@ -18,4 +18,4 @@ Cubrir solicitudes válidas, correo duplicado, contraseña actual incorrecta, p�
 P08 comprende el acceso y cierre de sesión. P13 conserva la administración de productos. La referencia histórica a T15 técnica corresponde a T13/P15 académica, validación de PostgreSQL y concurrencia.
 
 - [Tablero de tareas](https://github.com/JavierCruz0922/Ecomerce/wiki/Lista-de-tareas) · [Issue GitHub #10](https://github.com/JavierCruz0922/Ecomerce/issues/10) · [PR #9 de P08](https://github.com/JavierCruz0922/Ecomerce/pull/9).
-- El alta del issue en GitLab está pendiente. [T04 en GitLab](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/4) · [Elementos de trabajo de GitLab](https://gitlab.com/javiercruz0922/ecomerce/-/work_items).
+- [Issue GitLab #15](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/15). [T04 en GitLab](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/4) · [Elementos de trabajo de GitLab](https://gitlab.com/javiercruz0922/ecomerce/-/work_items).
