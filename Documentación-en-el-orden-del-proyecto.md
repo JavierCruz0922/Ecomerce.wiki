@@ -219,3 +219,7 @@ Registro del corte histórico de sincronización, pruebas y validaciones de Post
 ### Registro de tiempos de JLCA
 
 LOGT de JLCA, con horas estimadas de los PR y validación pendiente de JCBM. [Consultar Registro de tiempos de JLCA](https://github.com/JavierCruz0922/Ecomerce/wiki/Registro-de-tiempos-de-JLCA-TSPi-LOGT)
+
+### Gestión de cuenta del cliente
+
+T15/P20 amplía el menú de cuenta con edición de perfil y cambio de contraseña. [Consultar T15/P20](https://github.com/JavierCruz0922/Ecomerce/wiki/Gesti%C3%B3n-de-cuenta-del-cliente).

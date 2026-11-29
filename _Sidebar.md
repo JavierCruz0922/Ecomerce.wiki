@@ -24,6 +24,7 @@
 ### Seguimiento
 
 - [Lista de tareas](https://github.com/JavierCruz0922/Ecomerce/wiki/Lista-de-tareas)
+- [Gestión de cuenta del cliente](https://github.com/JavierCruz0922/Ecomerce/wiki/Gesti%C3%B3n-de-cuenta-del-cliente)
 - [Registro de reuniones](https://github.com/JavierCruz0922/Ecomerce/wiki/Registro-de-reuniones)
   - [Acta de reunión N.º 1](https://github.com/JavierCruz0922/Ecomerce/wiki/Acta-de-reuni%C3%B3n-1)
   - [Acta de reunión N.º 2](https://github.com/JavierCruz0922/Ecomerce/wiki/Acta-de-reuni%C3%B3n-2)
