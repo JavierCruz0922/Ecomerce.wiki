@@ -2,7 +2,7 @@
 
 **Caso seleccionado** [MR !6 · T14/P04, CI de GitLab y GitHub](https://gitlab.com/javiercruz0922/ecomerce/-/merge_requests/6) · [PR #17](https://github.com/JavierCruz0922/Ecomerce/pull/17) · [T14](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/14).
 
-**PDF académico** `TSP_E3_SGB05_inspeccion.pdf`. La fuente es la pestaña **Resumen** del MR !6, que conserva la descripción y la actividad original.
+**PDF académico** `TSP_E3_SGB05_inspeccion.pdf`. La fuente es la pestaña **Resumen** del MR !6, que conserva la descripción y la actividad original. [Descargar el PDF adjunto en T14](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/14#note_4429078285).
 
 ## Recorrido de la inspección
 
@@ -15,6 +15,8 @@
 | Fusión | GitLab integró el MR el 06/12/2026 a las 10:42:39 (Bogotá) en `29eadcd267c26f17f2e562fdf412e8314cd6ea37`. El pipeline final de `f54b643` pasó. El PR #17 apunta al mismo commit de fusión. [Commit](https://gitlab.com/javiercruz0922/ecomerce/-/commit/29eadcd267c26f17f2e562fdf412e8314cd6ea37) · [Pipeline 3159132796](https://gitlab.com/javiercruz0922/ecomerce/-/pipelines/3159132796). |
 
 La fila del Inspector 1 está sin diligenciar en la tabla original. Su comentario documenta la revisión de los resultados y aclara el alcance documental. Los eventos de aprobación acreditan la decisión registrada. No se verificaron líneas revisadas, minutos ni ejecución independiente del inspector humano. El resultado de Claude corresponde a la validación técnica de IA. Esta ficha complementa los registros originales con sus enlaces.
+
+El PDF también conserva el pipeline fallido de main en el commit de fusión. El pipeline del MR pasó antes de fusionar. El corte integral posterior sobre d64654d registró CI exitosa en main. [Pipeline del merge](https://gitlab.com/javiercruz0922/ecomerce/-/pipelines/3160775291) · [CI del corte integral](https://gitlab.com/javiercruz0922/ecomerce/-/pipelines/3161660993).
 
 ## Comparación de los cinco MR más recientes
 
