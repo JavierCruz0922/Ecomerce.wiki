@@ -180,6 +180,12 @@ El documento de referencia usa 1.4.1 para ambos límites del alcance.
 
 El documento de referencia pasa de 6.7 a 6.9.
 
+### 6.8 Evidencias de la Entrega 3
+
+[Evidencias de la Entrega 3](https://github.com/JavierCruz0922/Ecomerce/wiki/Evidencias-Entrega-3) · [Resultados de pruebas](https://github.com/JavierCruz0922/Ecomerce/wiki/Pruebas-y-control-de-calidad) · [Entrega 3](https://github.com/JavierCruz0922/Ecomerce/wiki/Entrega-3) · [Postmortem](https://github.com/JavierCruz0922/Ecomerce/wiki/Postmortem).
+
+El corte integral del 06/12/2026 registró 93 pruebas en SQLite, 25 en PostgreSQL, 52 controles HTTP y cinco escenarios de concurrencia. T08 registró 10 pruebas y 137 aserciones en SQLite aislado y quedó cerrada. JLCA confirmó la navegación con teclado en los flujos probados en Edge. En Brave móvil emulado (400 × 648) se confirmó el pedido #5 de PAP001 por $1.500 COP. T09 sigue abierta.
+
 ### 6.9 Conclusiones
 
 [Consultar Conclusiones](https://github.com/JavierCruz0922/Ecomerce/wiki/Conclusiones-y-referencias-del-informe-t%C3%A9cnico#69-conclusiones)
@@ -223,3 +229,7 @@ LOGT de JLCA, con horas estimadas de los PR y validación pendiente de JCBM. [Co
 ### Gestión de cuenta del cliente
 
 T15/P20 amplía el menú de cuenta con edición de perfil y cambio de contraseña. [Consultar T15/P20](https://github.com/JavierCruz0922/Ecomerce/wiki/Gesti%C3%B3n-de-cuenta-del-cliente).
+
+### Entrega 3 y sustentación
+
+[Entrega 3](https://github.com/JavierCruz0922/Ecomerce/wiki/Entrega-3) · [Postmortem](https://github.com/JavierCruz0922/Ecomerce/wiki/Postmortem) · [Registro de tiempos](https://github.com/JavierCruz0922/Ecomerce/wiki/Registro-de-tiempos-de-JLCA-TSPi-LOGT).

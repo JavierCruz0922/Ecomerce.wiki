@@ -36,6 +36,7 @@
 
 - [Evidencia técnica histórica del 22 de noviembre](https://github.com/JavierCruz0922/Ecomerce/wiki/Evidencia-t%C3%A9cnica-hist%C3%B3rica-del-22-de-noviembre)
 - [Evidencias visuales del informe TSP E2](https://github.com/JavierCruz0922/Ecomerce/wiki/Evidencias-visuales-del-informe-TSP-E2)
+- [Evidencias de la Entrega 3](https://github.com/JavierCruz0922/Ecomerce/wiki/Evidencias-Entrega-3)
 
 ### Equipo
 
@@ -51,5 +52,7 @@
 
 - [Primera entrega TSP](https://github.com/JavierCruz0922/Ecomerce/wiki/Primera-entrega-TSP)
 - [Segunda entrega TSP](https://github.com/JavierCruz0922/Ecomerce/wiki/Segunda-entrega-TSP)
+- [Entrega 3](https://github.com/JavierCruz0922/Ecomerce/wiki/Entrega-3)
+- [Postmortem](https://github.com/JavierCruz0922/Ecomerce/wiki/Postmortem)
 - [Lista de verificación previa a la entrega](https://github.com/JavierCruz0922/Ecomerce/wiki/Lista-de-verificaci%C3%B3n-previa-a-la-entrega)
 - [Conclusiones y referencias del informe técnico](https://github.com/JavierCruz0922/Ecomerce/wiki/Conclusiones-y-referencias-del-informe-t%C3%A9cnico)

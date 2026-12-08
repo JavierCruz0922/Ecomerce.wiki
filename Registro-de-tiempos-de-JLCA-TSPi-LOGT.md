@@ -77,3 +77,15 @@ Las estimaciones corresponden al alcance completo de cada tarea. Los PR, commits
 ## Referencia del formulario
 
 [Formulario LOGT de TSPi, material del Software Engineering Institute](https://niccs.cisa.gov/sites/default/files/documents/pdf/intro%20to%20assured%20sw%20eng_classpresentations.pdf) · [Medición del tiempo en TSP, secciones 1.4.7 y 1.4.8](https://resources.sei.cmu.edu/asset_files/TechnicalReport/2010_005_001_15254.pdf)
+
+## Tiempos oficiales asociados a tareas · 08/12/2026
+
+| Tarea | Actividad | Tiempo registrado en GitLab | Evidencia |
+| --- | --- | ---: | --- |
+| [T01](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/1) | Configuración inicial | 2 h | Tiempo acumulado de la tarea |
+| [T08](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/8) | Pruebas del carrito y límites de stock | 20 min | [Validación T08](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/8#note_4427220079) |
+| [T09](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/9) | QA manual en Edge y Brave | 1 h | [Registro de 1 h de T09](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/9#note_4428240731) |
+| [T11](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/11) | Propuesta de catálogo de 20 productos | 3 h | Tiempo acumulado de la tarea |
+| **Total de entradas oficiales** | | **6 h 20 min** | [Tablero](https://gitlab.com/javiercruz0922/ecomerce/-/work_items) |
+
+La hora de T09 fue informada como aproximada por JLCA. Cada entrada se cuenta una vez. Las demás tareas carecen de tiempo imputado en GitLab al corte. Las reconstrucciones históricas, las estimaciones y las duraciones de CI conservan su propio registro.

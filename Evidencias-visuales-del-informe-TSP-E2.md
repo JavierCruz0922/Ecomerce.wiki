@@ -19,3 +19,7 @@ Capturas del registro personal de Javier Cruz en la segunda entrega TSP. Las dos
 ![Ficha del bolígrafo azul con precio, disponibilidad y atribución](https://raw.githubusercontent.com/wiki/JavierCruz0922/Ecomerce/assets/detalle-boligrafo-azul.png)
 
 ![Página de créditos y licencias de imágenes del catálogo](https://raw.githubusercontent.com/wiki/JavierCruz0922/Ecomerce/assets/creditos-licencias-imagenes.png)
+
+## Evidencias de la Entrega 3
+
+La evidencia de QA, sincronización y tiempos del corte del 08/12/2026 se consulta en [Evidencias de la Entrega 3](https://github.com/JavierCruz0922/Ecomerce/wiki/Evidencias-Entrega-3).

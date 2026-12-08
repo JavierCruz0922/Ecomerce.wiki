@@ -47,3 +47,27 @@ Las 15 actualizaciones quedaron publicadas y verificadas en GitLab. Cada enlace 
 | T15 | [Gestión de cuenta del cliente](https://github.com/JavierCruz0922/Ecomerce/wiki/Gesti%C3%B3n-de-cuenta-del-cliente) · R01 (extensión) | Implementación · JLCA | Por acordar | T04/P08 · P20 | Pendiente | [Issue GitHub #10](https://github.com/JavierCruz0922/Ecomerce/issues/10) · [PR #9](https://github.com/JavierCruz0922/Ecomerce/pull/9) · [Issue GitLab #15](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/15) | Editar el perfil propio y cambiar la contraseña con validación y protección de sesión. |
 
 [Consultar Cambios en el estado de las tareas](https://github.com/JavierCruz0922/Ecomerce/wiki/Cambios%2C-desviaciones-y-acciones-correctivas#652-cambios-en-el-estado-de-las-tareas)
+
+## Corte de la Entrega 3 · 08/12/2026
+
+El tablero de GitLab es la fuente oficial. Al cierre de este corte hay 12 tareas cerradas y tres abiertas.
+
+| Tarea | Alcance | Estado | Estimación | Tiempo registrado en GitLab |
+| --- | --- | --- | ---: | ---: |
+| [T01](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/1) | Configuración inicial | Cerrada | 4 h | 2 h |
+| [T02](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/2) | Esquema de datos | Cerrada | 5 h | — |
+| [T03](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/3) | Carga de 20 productos | Cerrada | 4 h | — |
+| [T04](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/4) | Autenticación y administración | Cerrada | 7 h | — |
+| [T05](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/5) | Vistas del catálogo | Cerrada | 6 h | — |
+| [T06](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/6) | Búsqueda y filtros | Cerrada | 5 h | — |
+| [T07](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/7) | Carrito y validación de stock | Cerrada | 8 h | — |
+| [T08](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/8) | Interfaz del carrito | Cerrada | 7 h | 20 min |
+| [T09](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/9) | Pruebas QA | Abierta | 6 h | 1 h |
+| [T10](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/10) | Sustentación y entrega | Abierta | 6 h | — |
+| [T11](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/11) | Propuesta de catálogo | Cerrada | 4 h | 3 h |
+| [T12](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/12) | Livewire | Cerrada | 4 h | — |
+| [T13](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/13) | PostgreSQL y concurrencia | Cerrada | 4 h | — |
+| [T14](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/14) | CI y espejo | Cerrada | 4 h | — |
+| [T15](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/15) | Gestión de cuenta del cliente (P20) | Abierta | — | — |
+
+El guion indica que GitLab no tiene un valor registrado para ese campo. La suma oficial del tiempo registrado en las cuatro tareas con entradas es 6 h 20 min. [Tablero de GitLab](https://gitlab.com/javiercruz0922/ecomerce/-/work_items).
