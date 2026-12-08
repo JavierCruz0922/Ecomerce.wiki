@@ -15,3 +15,7 @@ En el corte del 08/12/2026, `main` del repositorio principal coincide en GitLab 
 El corte integral del 06/12/2026 registró 93 pruebas en SQLite, 25 en PostgreSQL, 52 controles HTTP y cinco escenarios de concurrencia. T08 registró 10 pruebas y 137 aserciones en SQLite aislado y quedó cerrada. JLCA confirmó la navegación con teclado en los flujos probados en Edge. En Brave móvil emulado (400 × 648) se confirmó el pedido #5 de PAP001 por $1.500 COP. T09 sigue abierta.
 
 El estado de la sustentación se sigue en [T10](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/10). [Lista de verificación](https://github.com/JavierCruz0922/Ecomerce/wiki/Lista-de-verificaci%C3%B3n-previa-a-la-entrega).
+
+## Evidencia de inspección
+
+- [Una inspección](https://github.com/JavierCruz0922/Ecomerce/wiki/Una-inspeccion)

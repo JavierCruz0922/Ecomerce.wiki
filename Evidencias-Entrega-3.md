@@ -14,3 +14,7 @@ Corte del 08/12/2026 · SGB05_8
 | Tiempos | 20 min de T08 y 1 h aproximada de T09, registrada en GitLab. [Validación T08](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/8#note_4427220079) · [Registro de 1 h de T09](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/9#note_4428240731). |
 
 [Entrega 3](https://github.com/JavierCruz0922/Ecomerce/wiki/Entrega-3) · [Postmortem](https://github.com/JavierCruz0922/Ecomerce/wiki/Postmortem) · [Registro de tiempos](https://github.com/JavierCruz0922/Ecomerce/wiki/Registro-de-tiempos-de-JLCA-TSPi-LOGT).
+
+## Evidencia de inspección
+
+- [Una inspección](https://github.com/JavierCruz0922/Ecomerce/wiki/Una-inspeccion)

@@ -54,5 +54,6 @@
 - [Segunda entrega TSP](https://github.com/JavierCruz0922/Ecomerce/wiki/Segunda-entrega-TSP)
 - [Entrega 3](https://github.com/JavierCruz0922/Ecomerce/wiki/Entrega-3)
 - [Postmortem](https://github.com/JavierCruz0922/Ecomerce/wiki/Postmortem)
+- [Una inspección](https://github.com/JavierCruz0922/Ecomerce/wiki/Una-inspeccion)
 - [Lista de verificación previa a la entrega](https://github.com/JavierCruz0922/Ecomerce/wiki/Lista-de-verificaci%C3%B3n-previa-a-la-entrega)
 - [Conclusiones y referencias del informe técnico](https://github.com/JavierCruz0922/Ecomerce/wiki/Conclusiones-y-referencias-del-informe-t%C3%A9cnico)
